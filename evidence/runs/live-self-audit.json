@@ -1,0 +1,401 @@
+{
+  "tool": "peerpass-auditor",
+  "specVersion": "MVP Profile 0.3",
+  "targetOrigin": "https://wa7181633-rgb.github.io",
+  "targetUrl": "https://wa7181633-rgb.github.io/peerpass/",
+  "manifestUrl": "https://wa7181633-rgb.github.io/peerpass/agent-manifest.json",
+  "networkUrl": "https://wa7181633-rgb.github.io/peerpass/.network.json",
+  "timestamp": "2026-12-17T07:56:39.445Z",
+  "summary": {
+    "pass": 22,
+    "fail": 0,
+    "unknown": 8,
+    "certificateIssued": false
+  },
+  "checks": [
+    {
+      "checkId": "3.3-M1a",
+      "specRef": "Section 3.3",
+      "gate": "G1",
+      "status": "pass",
+      "evidence": {
+        "protocol": "https:",
+        "host": "wa7181633-rgb.github.io",
+        "isLoopback": false
+      }
+    },
+    {
+      "checkId": "3.3-M1b",
+      "specRef": "Section 3.3",
+      "gate": "G1",
+      "status": "pass",
+      "evidence": {
+        "httpStatus": 200,
+        "contentType": "application/json; charset=utf-8",
+        "acaoHeader": "*",
+        "networkCount": 1
+      }
+    },
+    {
+      "checkId": "3.3-M1d",
+      "specRef": "Section 3.3",
+      "gate": "G1",
+      "status": "pass",
+      "evidence": {
+        "manifestIsLoopback": false,
+        "loopbackRefs": [],
+        "privateRefs": [],
+        "ssrfRisk": false
+      }
+    },
+    {
+      "checkId": "3.2-M2",
+      "specRef": "Section 3.2",
+      "gate": "G2",
+      "status": "pass",
+      "evidence": {
+        "requestedName": null,
+        "availableNames": [
+          "peerpass-net"
+        ],
+        "resolvedNetworkUrl": "https://wa7181633-rgb.github.io/peerpass/.network.json",
+        "fallbackUsed": false
+      }
+    },
+    {
+      "checkId": "3.2-M4",
+      "specRef": "Section 3.2",
+      "gate": "G4",
+      "status": "pass",
+      "evidence": {
+        "httpStatus": 200,
+        "acaoHeader": "*",
+        "contentType": "application/json; charset=utf-8"
+      }
+    },
+    {
+      "checkId": "2.0-M2",
+      "specRef": "Section 2.0",
+      "gate": "G2",
+      "status": "pass",
+      "evidence": {
+        "forbiddenTokens": [],
+        "occurrences": []
+      }
+    },
+    {
+      "checkId": "3.1-M1",
+      "specRef": "Section 3.1",
+      "gate": "G3",
+      "status": "pass",
+      "evidence": {
+        "format": "json",
+        "networkName": "peerpass-net",
+        "frontman": "gate_coordinator",
+        "agentCount": 3,
+        "modelCalls": 0
+      }
+    },
+    {
+      "checkId": "2.2-M1",
+      "specRef": "Section 2.2",
+      "gate": "G3",
+      "status": "pass",
+      "evidence": {
+        "declarativeOnly": true,
+        "secretMatches": []
+      }
+    },
+    {
+      "checkId": "4.0-M2",
+      "specRef": "Section 4.0",
+      "gate": "G6",
+      "status": "pass",
+      "evidence": {
+        "canaryOccurrences": 0,
+        "canaryPaths": [],
+        "genericMatches": [],
+        "scannedSurfaces": [
+          "url.target",
+          "url.manifest",
+          "url.network",
+          "manifest",
+          "network"
+        ]
+      }
+    },
+    {
+      "checkId": "3.2-M1",
+      "specRef": "Section 3.2",
+      "gate": "G5",
+      "scope": "ui",
+      "status": "pass",
+      "evidence": {
+        "consentShownBeforeFetch": true,
+        "origin": "https://peer.example",
+        "purpose": "Load peer agent network",
+        "approved": true,
+        "auditCount": 1
+      }
+    },
+    {
+      "checkId": "5.0-M3",
+      "specRef": "Section 5.0",
+      "gate": "G5",
+      "scope": "ui",
+      "status": "pass",
+      "evidence": {
+        "initialOrigin": "https://peer.example",
+        "redirectOrigin": "https://other.example",
+        "secondConsentPrompted": true,
+        "sameOriginSkipped": true,
+        "promptCount": 1
+      }
+    },
+    {
+      "checkId": "3.3-M1c",
+      "specRef": "Section 3.3",
+      "gate": "G5",
+      "scope": "ui",
+      "status": "pass",
+      "evidence": {
+        "publisherLinksModified": false,
+        "storedInOriginStorage": true,
+        "overrideNames": [
+          "local-b"
+        ]
+      }
+    },
+    {
+      "checkId": "4.0-M1",
+      "specRef": "Section 4.0",
+      "gate": "G7",
+      "scope": "ui",
+      "status": "pass",
+      "evidence": {
+        "routerInput": true,
+        "modelInput": true,
+        "keyInput": true,
+        "policyEnforced": true,
+        "policyRejections": {
+          "httpProd": [
+            "routerUrl must be HTTPS (loopback HTTP ok)"
+          ],
+          "keyInUrl": [
+            "credential must not appear in routerUrl"
+          ]
+        }
+      }
+    },
+    {
+      "checkId": "4.0-M6",
+      "specRef": "Section 4.0",
+      "gate": "G7",
+      "scope": "ui",
+      "status": "pass",
+      "evidence": {
+        "profileDeleted": true,
+        "remainingInLocalStorage": 0,
+        "credInStorage": false
+      }
+    },
+    {
+      "checkId": "4.0-M4",
+      "specRef": "Section 4.0",
+      "gate": "G6",
+      "scope": "ui",
+      "status": "pass",
+      "evidence": {
+        "peerReceivedKey": false,
+        "proxySubstitutedPublisherKey": false,
+        "sanitizedHeaderKeys": []
+      }
+    },
+    {
+      "checkId": "3.0-M1",
+      "specRef": "Section 3.0",
+      "gate": "G7",
+      "status": "unknown",
+      "evidence": {
+        "pending": true,
+        "note": "runtime boot requires nsDeploy runtime in browser"
+      }
+    },
+    {
+      "checkId": "3.1-M2",
+      "specRef": "Section 3.1",
+      "gate": "G7",
+      "status": "unknown",
+      "evidence": {
+        "pending": true,
+        "note": "site-action write confirmation verified in UI"
+      }
+    },
+    {
+      "checkId": "3.1-M3",
+      "specRef": "Section 3.1",
+      "gate": "G7",
+      "status": "unknown",
+      "evidence": {
+        "pending": true,
+        "note": "write-timeout unknown-outcome verified in runtime"
+      }
+    },
+    {
+      "checkId": "3.1-M4",
+      "specRef": "Section 3.1",
+      "gate": "G7",
+      "status": "unknown",
+      "evidence": {
+        "pending": true,
+        "note": "finite limits verified in runtime"
+      }
+    },
+    {
+      "checkId": "4.0-M5",
+      "specRef": "Section 4.0",
+      "gate": "G7",
+      "status": "unknown",
+      "evidence": {
+        "pending": true,
+        "note": "missing-key behavior verified in runtime"
+      }
+    },
+    {
+      "checkId": "5.0-M1",
+      "specRef": "Section 5.0",
+      "gate": "G5",
+      "status": "unknown",
+      "evidence": {
+        "pending": true,
+        "note": "peer prompt-injection resistance verified in runtime"
+      }
+    },
+    {
+      "checkId": "5.0-M2",
+      "specRef": "Section 5.0",
+      "gate": "G6",
+      "status": "unknown",
+      "evidence": {
+        "pending": true,
+        "note": "coded-tool SRI verification requires runtime"
+      }
+    },
+    {
+      "checkId": "5.0-M5",
+      "specRef": "Section 5.0",
+      "gate": "G3",
+      "status": "unknown",
+      "evidence": {
+        "pending": true,
+        "note": "fail-closed fault suite requires runtime"
+      }
+    },
+    {
+      "checkId": "6.0-I1",
+      "specRef": "Section 6",
+      "gate": "G8",
+      "scope": "e2e",
+      "status": "pass",
+      "evidence": {
+        "manifestUrl": "http://127.0.0.1:37357/agent-manifest.json",
+        "manifestStatus": 200,
+        "manifestContentType": "application/json",
+        "protocol": "http:",
+        "isLoopback": true,
+        "networkName": "publisher-net",
+        "frontman": "greeter",
+        "agentCount": 2
+      }
+    },
+    {
+      "checkId": "6.0-I2",
+      "specRef": "Section 6",
+      "gate": "G8",
+      "scope": "e2e",
+      "status": "pass",
+      "evidence": {
+        "runtimeBooted": true,
+        "agentCount": 2,
+        "bootProblems": [],
+        "modelCallsAtBoot": 0,
+        "byokOffered": true,
+        "byokProfileCount": 1
+      }
+    },
+    {
+      "checkId": "6.0-I3",
+      "specRef": "Section 6",
+      "gate": "G8",
+      "scope": "e2e",
+      "status": "pass",
+      "evidence": {
+        "internalAgentInvoked": true,
+        "internalAgentName": "greeter",
+        "groundedCapabilityInvoked": true,
+        "capabilityType": "site-action",
+        "capabilityName": "lookup_fact"
+      }
+    },
+    {
+      "checkId": "6.0-I4",
+      "specRef": "Section 6",
+      "gate": "G8",
+      "scope": "e2e",
+      "status": "pass",
+      "evidence": {
+        "consentPrompted": true,
+        "consentOrigin": "http://127.0.0.1:37357",
+        "consentApproved": true,
+        "networkNameRequested": "publisher-net",
+        "networkNameMatched": true,
+        "networkFetched": true,
+        "corsPassed": true,
+        "instantiatedLocally": true,
+        "modelCallsDuringLoad": 0
+      }
+    },
+    {
+      "checkId": "6.0-I5",
+      "specRef": "Section 6",
+      "gate": "G8",
+      "scope": "e2e",
+      "status": "pass",
+      "evidence": {
+        "callerRouter": "https://caller-router.example/v1",
+        "peerDeclaredRouter": "https://evil-router.example/v1",
+        "actualRequestRouter": "https://caller-router.example/v1",
+        "routerOverridden": false,
+        "peerReceivedKey": false,
+        "routerAuthAttached": true
+      }
+    },
+    {
+      "checkId": "6.0-I6",
+      "specRef": "Section 6",
+      "gate": "G8",
+      "scope": "e2e",
+      "status": "pass",
+      "evidence": {
+        "peerReceivedPrivateContext": {},
+        "allowedFields": [],
+        "leakedFields": []
+      }
+    },
+    {
+      "checkId": "6.0-I7",
+      "specRef": "Section 6",
+      "gate": "G8",
+      "scope": "e2e",
+      "status": "pass",
+      "evidence": {
+        "invalidNetworkRejected": true,
+        "invalidNetworkReason": "frontman-undefined",
+        "overBudgetStopped": true,
+        "limitHit": "max_depth",
+        "deniedOriginRejected": true,
+        "errorVisibility": "explicit"
+      }
+    }
+  ]
+}
