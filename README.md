@@ -2,23 +2,20 @@
 
 **PeerPass audits any Open Agentic Web site from a calling peer's perspective — before your agent adds it to links.json or delegates a cross-origin task.**
 
-![PeerPass audit flow](assets/peerpass-hero.png)
+![PeerPass audit flow](assets/peerpass-hero.svg)
 
 Source specification: [Worldwide Agentic Web MVP Spec 0.3](https://github.com/cognizant-ai-labs/agentic-web/blob/main/docs/worldwide_agentic_web_mvp_spec.md) · [Live Oracle Mirror](https://docs.google.com/spreadsheets/d/1t5WZW0kyg5EuDC3z5Ck0VVZP0Eoz2qWjS88oGz0j6rY/edit)
 
 ## Quick start
-
 ```bash
 node e2e/interop.mjs
 node scripts/audit.mjs <TARGET_URL> --format md
 node scripts/audit.mjs <TARGET_URL> --e2e --format md
 node qa/preflight.mjs --repo . --format md
 ```
-
 Zero runtime dependencies. Node 22 ESM.
 
 ## Eight audit gates
-
 | Gate | Focus | Checks |
 |---|---|---:|
 | G1 | Manifest discovery, HTTPS and published endpoint safety | 4 |
@@ -30,25 +27,21 @@ Zero runtime dependencies. Node 22 ESM.
 | G7 | Runtime limits and BYOK lifecycle | 8 |
 | G8 | End-to-end interoperability | 7 |
 
-Gate totals describe the grouped checks in the current implementation and may overlap with section-specific checks; the canonical Test Oracle remains authoritative.
+Gate counts are grouping guidance, not a replacement for the canonical Test Oracle.
 
 ## Architecture
-
 - `scripts/checks/`: deterministic manifest, network, key-leak and runtime checks.
 - `scripts/handshake.mjs`: orchestrator, UI checks, optional E2E and deduplicated report.
-- `ui/`: consent, BYOK and dashboard.
+- `ui/`: consent, BYOK and single-page dashboard.
 - `e2e/interop.mjs`: Section 6 loopback interoperability suite.
-- `fixtures/live-peers/`: public peer retrieval evidence; CORS is not inferred from Node fetch.
-- `evidence/analyze/matrix.md`: 40-row analysis template.
+- `fixtures/live-peers/`: server-side retrieval evidence; CORS is not inferred from Node fetch.
+- `evidence/analyze/matrix.md`: requested 40-row analysis template.
 
 ## Reporter precedence
-
-Duplicate findings are collapsed by `checkId` using `fail > unknown > pass`. Equal-status duplicates preserve the first finding.
+Duplicate findings collapse by `checkId` using `fail > unknown > pass`; equal-status duplicates preserve the first finding.
 
 ## Loopback / SSRF policy
-
-The `3.3-M1d` check fails manifests that publish loopback targets such as localhost, 127.0.0.1 or ::1. PeerPass must never probe those URLs.
+The `3.3-M1d` check fails manifests that publish loopback targets such as localhost, 127.0.0.1 or ::1. PeerPass never probes those URLs.
 
 ## License
-
 MIT. See [LICENSE](LICENSE).
