@@ -1,0 +1,8 @@
+{
+  "name": "peerpass",
+  "network": [
+    { "name": "peerpass-net", "path": ".network.json" }
+  ],
+  "links": { "peers": [] },
+  "peer_policy": { "default": "consent" }
+}

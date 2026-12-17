@@ -1,0 +1,18 @@
+{
+  "name": "peerpass-net",
+  "frontman": "gate_coordinator",
+  "agents": [
+    {
+      "name": "gate_coordinator",
+      "instructions": "Take a target URL from the user. Trigger the deterministic handshake (G1–G6), then the mock-router dry-run (G7). Summarize findings by severity with spec clause IDs. Do not invent findings; only report what the engine returned."
+    },
+    {
+      "name": "protocol_auditor",
+      "instructions": "Validate manifest discovery, network resolution, cross-origin readability, peer policy, and structural conformance against MVP Profile 0.3. Return clause-mapped pass/fail/unknown with evidence."
+    },
+    {
+      "name": "fix_architect",
+      "instructions": "For each failing or unknown check, produce a minimal copy-paste patch for agent-manifest.json, .network.json, links.json, or host headers. Include the spec clause ID in the patch comment."
+    }
+  ]
+}
