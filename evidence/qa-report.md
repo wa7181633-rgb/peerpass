@@ -1,0 +1,6 @@
+- [PASS] live-https: {"protocol":"https:","isLoopback":false}
+- [PASS] manifest-200-json-cors: {"status":200,"contentType":"application/json; charset=utf-8","acao":"*","hasManifest":true}
+- [PASS] e2e-interop: {"pass":7,"fail":0,"unknown":0}
+- [PASS] license-mit: {"isMit":true}
+- [PASS] no-real-keys: {"count":0,"hits":[]}
+- [UNKNOWN] video-public: {"reason":"no-url-provided"}
