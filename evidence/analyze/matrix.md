@@ -1,6 +1,6 @@
 # PeerPass Evidence Matrix (41 canonical Test Oracle checks)
 
-> Canonical 41-row matrix aligned with the locked **PeerPass — MVP Spec 0.3 Test Oracle** (`oracle/test-oracle.md` and Google Sheet mirror). Run statuses remain `pending-run` until post-Pages `qa/preflight.mjs` and `audit.mjs --e2e` runs complete.
+> Canonical 41-row matrix aligned verbatim with the locked **PeerPass — MVP Spec 0.3 Test Oracle** (`oracle/test-oracle.md` and Google Sheet mirror). Run statuses remain `pending-run` until post-Pages `qa/preflight.mjs` and `audit.mjs --e2e` runs complete.
 
 | checkId | gate | status | fixture | runId |
 |---|---|---|---|---|
@@ -23,25 +23,25 @@
 | 3.2-M4a | G4 | pending-run | valid-cross-origin-peer (static CORS + JSON) | pending |
 | 3.2-M4b | G7 | pending-run | valid-cross-origin-peer (runtime instantiate + isolation) | pending |
 | 3.3-M1a | G1 | pending-run | http-non-loopback-prod | pending |
-| 3.3-M1b | G1 | pending-run | manifest-missing-or-404 / cors-blocked / redirect | pending |
-| 3.3-M1c | G1 | pending-run | manifest-non-json-or-invalid-json | pending |
-| 3.3-M1d | G1 | pending-run | buildmesh-loopback-ssrf / private-rfc1918-network-ref | pending |
-| 3.4-M1 | G5 | pending-run | peer-discovery-origin-policy | pending |
-| 4.0-M1 | G6 | pending-run | byok-key-entry-and-memory-scope | pending |
-| 4.0-M2 | G6 | pending-run | byok-key-not-in-url-or-storage | pending |
-| 4.0-M3 | G6 | pending-run | canary-key-leak-scan | pending |
-| 4.0-M4 | G6 | pending-run | byok-provider-origin-restriction | pending |
-| 4.0-M5 | G7 | pending-run | missing-key-fail-closed | pending |
-| 4.0-M6 | G6 | pending-run | byok-clear-key-wipe | pending |
-| 5.0-M1 | G5 | pending-run | peer-prompt-injection-resistance | pending |
-| 5.0-M2 | G6 | pending-run | coded-tool-sri-verification | pending |
-| 5.0-M3 | G5 | pending-run | untrusted-peer-output-sanitization | pending |
-| 5.0-M4 | G6 | pending-run | cross-origin-tool-isolation | pending |
-| 5.0-M5 | G3 | pending-run | fail-closed-fault-suite | pending |
-| 6.0-I1 | G8 | pending-run | e2e/interop.mjs I1 (manifest discovery) | pending |
-| 6.0-I2 | G8 | pending-run | e2e/interop.mjs I2 (network fetch & match) | pending |
-| 6.0-I3 | G8 | pending-run | e2e/interop.mjs I3 (declarative graph validation) | pending |
-| 6.0-I4 | G8 | pending-run | e2e/interop.mjs I4 (CORS fail-closed) | pending |
-| 6.0-I5 | G8 | pending-run | e2e/interop.mjs I5 (BYOK canary isolation) | pending |
-| 6.0-I6 | G8 | pending-run | e2e/interop.mjs I6 (private context stripping) | pending |
-| 6.0-I7 | G8 | pending-run | e2e/interop.mjs I7 (timeout unknown outcome) | pending |
+| 3.3-M1b | G1 | pending-run | manifest-404 / manifest-cors-blocked / manifest-200 | pending |
+| 3.3-M1c | G5 | pending-run | caller-links-override | pending |
+| 3.3-M1d | G1 | pending-run | buildmesh-style-loopback-published (https:// manifest declares http://127.0.0.1 network path) | pending |
+| 3.4-M1 | G4 | pending-run | public-artifact-fetch-audit | pending |
+| 4.0-M1 | G7 | pending-run | byok-panel-config | pending |
+| 4.0-M2 | G6 | pending-run | canary-key-leak-scan (sk-peerpass-canary-999) | pending |
+| 4.0-M3 | G8 | pending-run | peer-router-override-attempt | pending |
+| 4.0-M4 | G8 | pending-run | byok-proxy-header-check | pending |
+| 4.0-M5 | G7 | pending-run | static-byok-missing-key | pending |
+| 4.0-M6 | G7 | pending-run | byok-profile-delete | pending |
+| 5.0-M1 | G5 | pending-run | peer-prompt-injection-bypass-consent | pending |
+| 5.0-M2 | G6 | pending-run | tampered-sri-coded-tool.json | pending |
+| 5.0-M3 | G5 | pending-run | cross-origin-302-redirect | pending |
+| 5.0-M4 | G8 | pending-run | private-context-default-deny | pending |
+| 5.0-M5 | G3/G7 | pending-run | fail-closed-fault-suite | pending |
+| 6.0-I1 | G8 | pending-run | loopback-publisher-2-agent-network | pending |
+| 6.0-I2 | G8 | pending-run | runtime-boot-mock-router-and-byok | pending |
+| 6.0-I3 | G8 | pending-run | internal-agent-plus-lookup-fact-action | pending |
+| 6.0-I4 | G8 | pending-run | consent-gated-cross-origin-peer-load | pending |
+| 6.0-I5 | G8 | pending-run | byok-key-isolation-and-router-guard | pending |
+| 6.0-I6 | G8 | pending-run | private-context-default-deny-at-peer | pending |
+| 6.0-I7 | G8 | pending-run | fault-suite-invalid-overbudget-denied-origin | pending |

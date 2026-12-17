@@ -6,5 +6,8 @@ Source specification: https://github.com/cognizant-ai-labs/agentic-web/blob/main
 
 - Total Checks: **41** (`0` pending)
 - Expected Pass: **23** | Expected Fail: **16** | Expected Unknown: **2**
-- Includes `3.3-M1d` (BuildMesh loopback SSRF check in `manifest.mjs`, pending ChatGPT PR merge)
+- Includes `3.3-M1d` (BuildMesh loopback + RFC1918 SSRF check in `manifest.mjs`, scans both `$.manifest` and `$.network`). Evidence schema:
+  ```json
+  { "manifestIsLoopback": false, "loopbackRefs": [], "privateRefs": [], "ssrfRisk": false }
+  ```
 - Includes `6.0-I1` through `6.0-I7` (Section 6 real loopback E2E interop suite in `e2e/interop.mjs`)
