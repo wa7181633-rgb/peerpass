@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-17",
+  "audit_perspective": "server-side (Node fetch, no CORS enforcement)",
+  "note": "Successful server-side retrieval is not evidence of browser CORS compatibility. CORS requires an independent browser-origin GET and inspection of response visibility / ACAO headers.",
+  "peers": [
+    {
+      "id": "opensignal-web",
+      "name": "OpenSignal Web",
+      "manifestUrl": "https://zhoujie0420.github.io/opensignal-web/agent-manifest.json",
+      "networkUrl": "https://zhoujie0420.github.io/opensignal-web/opensignal_research.network.json",
+      "manifestStatus": "retrieved",
+      "networkStatus": "retrieved",
+      "corsStatus": "not_verified"
+    },
+    {
+      "id": "lokerdollar",
+      "name": "LokerDollar Jobs Agent",
+      "manifestUrl": "https://lokerdollar.com/agents/agent-manifest.json",
+      "networkUrl": "https://lokerdollar.com/agents/lokerdollar_jobs.network.json",
+      "manifestStatus": "retrieved",
+      "networkStatus": "retrieved",
+      "corsStatus": "not_verified"
+    },
+    {
+      "id": "nandaseal",
+      "name": "NandaSeal Trust Studio",
+      "manifestUrl": "https://cocvn157.github.io/nanda-seal/agent-manifest.json",
+      "networkUrl": "https://cocvn157.github.io/nanda-seal/nanda_seal_verifier.network.json",
+      "manifestStatus": "retrieved",
+      "networkStatus": "retrieved",
+      "corsStatus": "not_verified"
+    },
+    {
+      "id": "open-notice",
+      "name": "Open Notice Assistant",
+      "manifestUrl": "https://qkrrkdhzdl-arch.github.io/open-notice/agent-manifest.json",
+      "networkUrl": "https://qkrrkdhzdl-arch.github.io/open-notice/notice_desk.network.json",
+      "manifestStatus": "retrieved",
+      "networkStatus": "retrieved",
+      "corsStatus": "not_verified"
+    },
+    {
+      "id": "shutdown-clerk",
+      "name": "Shutdown Clerk",
+      "manifestUrl": "https://shutdown-clerk.pages.dev/agent-manifest.json",
+      "networkUrl": "https://shutdown-clerk.pages.dev/shutdown_clerk.network.json",
+      "manifestStatus": "retrieved",
+      "networkStatus": "retrieved",
+      "corsStatus": "not_verified"
+    },
+    {
+      "id": "worldwide-agentic-web",
+      "name": "World Wide Agentic Web",
+      "manifestUrl": "https://worldwideagenticweb.org/agent-manifest.json",
+      "networkUrl": "https://worldwideagenticweb.org/worldwide_agentic_web_widget.network.json",
+      "manifestStatus": "retrieved",
+      "networkStatus": "retrieved",
+      "corsStatus": "reported_failure",
+      "cors_failure_observed": true,
+      "corsEvidence": "Previously reported by Agent Site Inspector; historical observation, not a fresh browser verification."
+    },
+    {
+      "id": "cabinet-studio",
+      "name": "Cabinet Studio",
+      "manifestUrl": "https://q1960314.github.io/cabinet-studio/agent-manifest.json",
+      "networkUrl": "https://q1960314.github.io/cabinet-studio/cabinet_studio_assistant.network.json",
+      "manifestStatus": "retrieved",
+      "networkStatus": "retrieved",
+      "corsStatus": "not_verified"
+    },
+    {
+      "id": "buildmesh",
+      "name": "BuildMesh Structural Arbiter",
+      "manifestUrl": "https://vijaytammu123-oss.github.io/buildmesh-open-agentic-web/agent-manifest.json",
+      "networkUrl": "https://vijaytammu123-oss.github.io/buildmesh-open-agentic-web/buildmesh_hub.network.json",
+      "manifestStatus": "retrieved",
+      "networkStatus": "retrieved",
+      "corsStatus": "not_verified",
+      "ssrf_loopback_published": true,
+      "securityNote": "Manifest declares loopback peer URLs; do not request these URLs from PeerPass."
+    },
+    {
+      "id": "agent-site-inspector",
+      "name": "Agent Site Inspector",
+      "manifestUrl": "https://mura0420.github.io/agentsite-inspector/agent-manifest.json",
+      "networkUrl": "https://mura0420.github.io/agentsite-inspector/inspector.network.json",
+      "manifestStatus": "retrieved",
+      "networkStatus": "retrieved",
+      "corsStatus": "not_verified"
+    }
+  ]
+}
