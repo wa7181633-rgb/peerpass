@@ -1,46 +1,47 @@
-# PeerPass Evidence Matrix (40-row template)
+# PeerPass Evidence Matrix (41 canonical Test Oracle checks)
 
-> The repository Test Oracle currently identifies 41 locked checks. This requested 40-row matrix is a scoped evidence template; replace PP placeholders with the 40 canonical check IDs selected for the analysis run. Never represent placeholders as oracle IDs.
+> Canonical 41-row matrix aligned verbatim with the locked **PeerPass — MVP Spec 0.3 Test Oracle** (`oracle/test-oracle.md` and Google Sheet mirror). Run statuses remain `pending-run` until post-Pages `qa/preflight.mjs` and `audit.mjs --e2e` runs complete.
 
-| checkId | status | fixture | runId |
-|---|---|---|---|
-| PP-001 | unknown | pending | pending |
-| PP-002 | unknown | pending | pending |
-| PP-003 | unknown | pending | pending |
-| PP-004 | unknown | pending | pending |
-| PP-005 | unknown | pending | pending |
-| PP-006 | unknown | pending | pending |
-| PP-007 | unknown | pending | pending |
-| PP-008 | unknown | pending | pending |
-| PP-009 | unknown | pending | pending |
-| PP-010 | unknown | pending | pending |
-| PP-011 | unknown | pending | pending |
-| PP-012 | unknown | pending | pending |
-| PP-013 | unknown | pending | pending |
-| PP-014 | unknown | pending | pending |
-| PP-015 | unknown | pending | pending |
-| PP-016 | unknown | pending | pending |
-| PP-017 | unknown | pending | pending |
-| PP-018 | unknown | pending | pending |
-| PP-019 | unknown | pending | pending |
-| PP-020 | unknown | pending | pending |
-| PP-021 | unknown | pending | pending |
-| PP-022 | unknown | pending | pending |
-| PP-023 | unknown | pending | pending |
-| PP-024 | unknown | pending | pending |
-| PP-025 | unknown | pending | pending |
-| PP-026 | unknown | pending | pending |
-| PP-027 | unknown | pending | pending |
-| PP-028 | unknown | pending | pending |
-| PP-029 | unknown | pending | pending |
-| PP-030 | unknown | pending | pending |
-| PP-031 | unknown | pending | pending |
-| PP-032 | unknown | pending | pending |
-| PP-033 | unknown | pending | pending |
-| PP-034 | unknown | pending | pending |
-| PP-035 | unknown | pending | pending |
-| PP-036 | unknown | pending | pending |
-| PP-037 | unknown | pending | pending |
-| PP-038 | unknown | pending | pending |
-| PP-039 | unknown | pending | pending |
-| PP-040 | unknown | pending | pending |
+| checkId | gate | status | fixture | runId |
+|---|---|---|---|---|
+| 2.0-M1 | G2 | pending-run | valid-peer/agent-manifest.json -> .network.json | pending |
+| 2.0-M2 | G2 | pending-run | unresolved-include.network.json (include, ${ENV}, file://) | pending |
+| 2.1-M1 | G5 | pending-run | private-context-undeclared.json | pending |
+| 2.1-M2 | G4 | pending-run | cors-blocked-peer / unavailable MCP | pending |
+| 2.2-M1 | G3 | pending-run | secret-in-instructions.network.json | pending |
+| 3.0-M1 | G7 | pending-run | runtime-boot-valid | pending |
+| 3.1-M1a | G3/G7 | pending-run | malformed-network.json | pending |
+| 3.1-M1b | G3/G7 | pending-run | duplicate-agent-ref.json | pending |
+| 3.1-M1c | G3/G7 | pending-run | missing-front-agent.json | pending |
+| 3.1-M1d | G3/G7 | pending-run | unsupported-exec-def.json | pending |
+| 3.1-M2 | G7 | pending-run | site-action-write-invalid-args & valid | pending |
+| 3.1-M3 | G7 | pending-run | write-timeout-after-dispatch | pending |
+| 3.1-M4 | G7 | pending-run | over-budget-depth.json & repeat-same-agent-valid.json | pending |
+| 3.2-M1 | G5 | pending-run | third-party-origin-contact | pending |
+| 3.2-M2 | G2 | pending-run | missing-network-name / valid match | pending |
+| 3.2-M3 | G8 | pending-run | peer-returns-undeclared-private-field | pending |
+| 3.2-M4a | G4 | pending-run | valid-cross-origin-peer (static CORS + JSON) | pending |
+| 3.2-M4b | G7 | pending-run | valid-cross-origin-peer (runtime instantiate + isolation) | pending |
+| 3.3-M1a | G1 | pending-run | http-non-loopback-prod | pending |
+| 3.3-M1b | G1 | pending-run | manifest-404 / manifest-cors-blocked / manifest-200 | pending |
+| 3.3-M1c | G5 | pending-run | caller-links-override | pending |
+| 3.3-M1d | G1 | pending-run | buildmesh-style-loopback-published (https:// manifest declares http://127.0.0.1 network path) | pending |
+| 3.4-M1 | G4 | pending-run | public-artifact-fetch-audit | pending |
+| 4.0-M1 | G7 | pending-run | byok-panel-config | pending |
+| 4.0-M2 | G6 | pending-run | canary-key-leak-scan (sk-peerpass-canary-999) | pending |
+| 4.0-M3 | G8 | pending-run | peer-router-override-attempt | pending |
+| 4.0-M4 | G8 | pending-run | byok-proxy-header-check | pending |
+| 4.0-M5 | G7 | pending-run | static-byok-missing-key | pending |
+| 4.0-M6 | G7 | pending-run | byok-profile-delete | pending |
+| 5.0-M1 | G5 | pending-run | peer-prompt-injection-bypass-consent | pending |
+| 5.0-M2 | G6 | pending-run | tampered-sri-coded-tool.json | pending |
+| 5.0-M3 | G5 | pending-run | cross-origin-302-redirect | pending |
+| 5.0-M4 | G8 | pending-run | private-context-default-deny | pending |
+| 5.0-M5 | G3/G7 | pending-run | fail-closed-fault-suite | pending |
+| 6.0-I1 | G8 | pending-run | loopback-publisher-2-agent-network | pending |
+| 6.0-I2 | G8 | pending-run | runtime-boot-mock-router-and-byok | pending |
+| 6.0-I3 | G8 | pending-run | internal-agent-plus-lookup-fact-action | pending |
+| 6.0-I4 | G8 | pending-run | consent-gated-cross-origin-peer-load | pending |
+| 6.0-I5 | G8 | pending-run | byok-key-isolation-and-router-guard | pending |
+| 6.0-I6 | G8 | pending-run | private-context-default-deny-at-peer | pending |
+| 6.0-I7 | G8 | pending-run | fault-suite-invalid-overbudget-denied-origin | pending |
