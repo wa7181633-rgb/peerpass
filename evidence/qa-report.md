@@ -3,4 +3,4 @@
 - [PASS] e2e-interop: {"pass":7,"fail":0,"unknown":0}
 - [PASS] license-mit: {"isMit":true}
 - [PASS] no-real-keys: {"count":0,"hits":[]}
-- [UNKNOWN] video-public: {"reason":"no-url-provided"}
+- [PASS] video-public: {"title":"PeerPass — Agent Handshake Auditor (Open Agentic Web Challenge)","authorName":"Masti Kids TV"}

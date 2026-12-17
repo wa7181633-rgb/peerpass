@@ -7,7 +7,7 @@
 - **Live Dashboard:** https://wa7181633-rgb.github.io/peerpass/
 - **Agent Manifest:** https://wa7181633-rgb.github.io/peerpass/agent-manifest.json
 - **Network Definition:** https://wa7181633-rgb.github.io/peerpass/.network.json
-- **Demo Video:** *(Pending public YouTube URL — add once uploaded and verified with `qa/preflight.mjs --video`)*
+- **Demo Video (< 2:00, Public YouTube):** https://www.youtube.com/watch?v=GWeKjwZ_XT4
 - **Source Specification:** [Worldwide Agentic Web MVP Spec 0.3](https://github.com/cognizant-ai-labs/agentic-web/blob/main/docs/worldwide_agentic_web_mvp_spec.md) · [Live Test Oracle Mirror](https://docs.google.com/spreadsheets/d/1t5WZW0kyg5EuDC3z5Ck0VVZP0Eoz2qWjS88oGz0j6rY/edit)
 
 ## Quick start
@@ -15,7 +15,7 @@
 node e2e/interop.mjs
 node scripts/audit.mjs https://wa7181633-rgb.github.io/peerpass/ --format md
 node scripts/audit.mjs https://wa7181633-rgb.github.io/peerpass/ --e2e --format md
-node qa/preflight.mjs --url https://wa7181633-rgb.github.io/peerpass/ --repo . --format md
+node qa/preflight.mjs --url https://wa7181633-rgb.github.io/peerpass/ --video https://www.youtube.com/watch?v=GWeKjwZ_XT4 --repo . --format md
 ```
 Zero runtime dependencies. Node 22 ESM.
 

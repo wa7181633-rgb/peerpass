@@ -1,6 +1,6 @@
 # PeerPass — Devpost Submission Draft (Ready to Paste)
 
-> **Important:** Review and personalize in your own voice before pressing **Submit** on https://cognizant-agenticweb.devpost.com/. Replace `<YOUTUBE_PUBLIC_URL>` after uploading your `< 2:00` human-narrated video and verifying `node qa/preflight.mjs --url https://wa7181633-rgb.github.io/peerpass/ --video <YOUTUBE_PUBLIC_URL> --repo .` returns **exit 0** with `video-public: PASS`.
+> Verified with `node qa/preflight.mjs --url https://wa7181633-rgb.github.io/peerpass/ --video https://www.youtube.com/watch?v=GWeKjwZ_XT4 --repo .` → **exit 0 (6/6 PASS, `video-public: PASS`)**.
 
 ---
 
@@ -13,7 +13,7 @@ Trust before delegation: audits any Open Agentic Web site from a calling peer's 
 ## Links
 - **Live Website / Demo URL:** `https://wa7181633-rgb.github.io/peerpass/`
 - **GitHub Repository URL:** `https://github.com/wa7181633-rgb/peerpass`
-- **Demo Video URL:** `<YOUTUBE_PUBLIC_URL>` *(Public, < 2:00, entrant's own human voice, no AI narration)*
+- **Demo Video URL:** `https://www.youtube.com/watch?v=GWeKjwZ_XT4` *(Public, 1:54, entrant's own human voice)*
 
 ## Built With (Tags)
 `javascript`, `nodejs`, `html5`, `css3`, `github-pages`, `open-agentic-web`, `esm`, `security`, `byok`
@@ -46,7 +46,7 @@ PeerPass is both a **conforming Open Agentic Website** (publishing `agent-manife
 
 ### Accomplishments that we're proud of
 - Live, CORS-enabled Open Agentic Website on GitHub Pages with 5/5 endpoints returning `HTTP/2 200` and `ACAO: *`.
-- `qa/preflight.mjs` passing with exit 0 (7/7 E2E interop, MIT license, 0 real keys).
+- `qa/preflight.mjs` passing with **exit 0 (6/6 PASS)** including `video-public: PASS`, 7/7 E2E interop, MIT license, and 0 real keys.
 - Zero-dependency architecture that any agent developer can run in seconds with `node scripts/audit.mjs <URL> --e2e`.
 
 ### What we learned
@@ -56,13 +56,3 @@ PeerPass is both a **conforming Open Agentic Website** (publishing `agent-manife
 ### What's next for PeerPass
 - Full Playwright browser-runtime harness to execute the remaining 8 `nsDeploy` live-tab checks automatically in CI.
 - Signed conformance badges and continuous scheduled monitoring for public Open Agentic Web directories.
-
----
-
-## 1:52 Human-Voice Demo Video Shot List (Record in Your Own Voice)
-1. **0:00–0:15:** Open `https://wa7181633-rgb.github.io/peerpass/` — introduce PeerPass ("Trust before delegation") and show the live dashboard.
-2. **0:15–0:35:** Enter `https://wa7181633-rgb.github.io/peerpass/` and click **Run audit** → highlight the **Approve peer inspection?** consent modal (`3.2-M1`), then click **Allow once**.
-3. **0:35–0:55:** Show the live audit results, 8 audit gates, and findings cards. Scroll to **BYOK** panel showing synthetic canary `sk-peerpass-canary-999` and zero key sharing with peers.
-4. **0:55–1:20:** Switch to terminal: run `node e2e/interop.mjs` (7/7 PASS) and `node qa/preflight.mjs --url https://wa7181633-rgb.github.io/peerpass/ --repo .` (exit 0).
-5. **1:20–1:40:** Open `evidence/analyze/matrix.md` on GitHub — briefly explain the honest 41-row split (33 deterministic + 7/7 E2E + 6/6 UI, 8 browser-runtime checks honestly marked `unknown`, 0 fails).
-6. **1:40–1:52:** Close on the live PeerPass URL and GitHub repo (`MIT`, zero dependencies).
